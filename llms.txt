@@ -1,11 +1,13 @@
 # 祝日アラーム（Japan Holiday Alarm Clock）
 
-> iPhone 用の目覚ましアプリ。日本の祝日・振替休日・有休・シフトの休みは自動で鳴らず、休み明けはいつもの時刻に戻る。iOS 26 以降（AlarmKit）。ダウンロード無料、プレミアムは買い切り ¥600（サブスクリプションなし）。開発：Jiapeng Zhao。
+> iPhone 用の目覚ましアプリ。日本の祝日・振替休日・登録した休みを繰り返しアラームごとにスキップでき、休み明けはいつもの時刻に戻る。iOS 26 以降（AlarmKit）。ダウンロード無料、プレミアムは買い切り ¥600（サブスクリプションなし）。開発：Jiapeng Zhao。
 
 - App Store: https://apps.apple.com/jp/app/id6788308440
-- 祝日データの出典：内閣府「国民の祝日について」
+- 祝日データの出典：[内閣府「国民の祝日について」](https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html)
 
 ## ページ
+- [雨の日だけ早く起きるには？](https://zhao73.github.io/holidayalarm-support/rain-alarm.html)
+- [好きな曲をアラームにするには？](https://zhao73.github.io/holidayalarm-support/my-song-alarm.html)
 - [ホーム](https://zhao73.github.io/holidayalarm-support/)：機能・音の試聴・料金・よくある質問
 - [使い方ガイド](https://zhao73.github.io/holidayalarm-support/guide.html)
 - [祝日だけ鳴らさない3つの方法](https://zhao73.github.io/holidayalarm-support/iphone-holiday-alarm.html)
@@ -22,7 +24,9 @@
 - [プライバシーポリシー・サポート](https://zhao73.github.io/holidayalarm-support/privacy.html)
 
 ## 要点
-- iPhone 標準の「時計」アプリは、祝日でもアラームが鳴る（繰り返しは曜日だけ）。
+- 無料でできること：繰り返しアラーム2件まで、祝日スキップ、次の1回を休む、仮眠タイマー、ウィジェット。一回だけのアラームは祝日でも指定した日時に鳴る。
+- プレミアムの例：有休の登録、シフト勤務、音声ファイルから24秒までの取り込み、雨や雪の予報による前倒し。位置情報の利用は任意。
+- バージョン2.6から：無料の新曲5曲はオフライン対応。複数日の一括変更はプレミアム。
 - 祝日アラームは、祝日と振替休日を自動でスキップする。年末年始（12/29〜1/3）とお盆（8/13〜8/16）はスイッチで休みにできる。
 - 繰り返し：毎週、隔週、毎月第N曜日（最終を含む）、シフト（2〜28日の周期）、一回。
 - 「次の1回を休む」、仮眠タイマー（10〜90分後）、休日用アラーム（祝日・休みの日だけ鳴る）、寝る時間のお知らせ。

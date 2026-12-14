@@ -1,7 +1,57 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-14",
   "sounds": [
+    {
+      "id": "remote.step",
+      "ja": "ステップ",
+      "en": "Step",
+      "intensity": "balanced",
+      "scene": "balanced",
+      "access": "premium",
+      "badge": {
+        "ja": "NEW",
+        "en": "NEW"
+      },
+      "featured": false,
+      "files": {
+        "normal": {
+          "path": "v1/step.caf",
+          "sha256": "7589c0c98cc0dddb75c0dc1361a192fdc1691ab8cdd5d2c62a4666149952cbef",
+          "bytes": 2116929
+        },
+        "crescendo": {
+          "path": "v1/step_crescendo.caf",
+          "sha256": "886245f99f27a4dc2c12423a28c75e2a0f3bfda4ff81b42aa8d15d514224f04a",
+          "bytes": 2116929
+        }
+      }
+    },
+    {
+      "id": "remote.window",
+      "ja": "窓をあけて",
+      "en": "Open the Window",
+      "intensity": "gentle",
+      "scene": "gentle",
+      "access": "free",
+      "badge": {
+        "ja": "NEW",
+        "en": "NEW"
+      },
+      "featured": false,
+      "files": {
+        "normal": {
+          "path": "v1/window.caf",
+          "sha256": "3cd8a2172b435463ffc062c6325bf3e08bc87c96a19c528bec7783920d82d847",
+          "bytes": 2116929
+        },
+        "crescendo": {
+          "path": "v1/window_crescendo.caf",
+          "sha256": "36469bd0bd39640879d4b792e39a33c61f959d3dfec22ef90f129a8257e40bb9",
+          "bytes": 2116929
+        }
+      }
+    },
     {
       "id": "remote.hawaii",
       "ja": "ハワイアンの朝",
